@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>making side menu</title>
+    <link rel="stylesheet" href="./24-07-2025.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="hb" onclick="pen()"><i class="fa-solid fa-bars"></i></div>
+    <div class="side-menu">
+        <span class="cross" onclick="lose()">&times;</span>
+        <div>Home</div>
+        <div>About</div>
+        <div>Contact Us</div>
+        <div>pricing</div>
+        <div>Services</div>
+    </div>
+    <script>
+        function pen(){
+            document.getElementsByClassName("side-menu")[0].style="left:0px"
+        }
+        function lose(){
+            document.getElementsByClassName("side-menu")[0].style="left:-200px"
+        }
+    </script>
+</body>
+</html>
